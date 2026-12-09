@@ -112,6 +112,15 @@
 
 ---
 
+## 🧪 USTLABS
+
+<p align="center">
+  <img src="./assets/ustlabs-logo.png" width="200" alt="USTLABS" />
+</p>
+<p align="center"><sub>Apps, tools and experiments built under <b>USTLABS</b>.</sub></p>
+
+---
+
 ## 🚀 Featured Projects
 
 | Project | What it does | Built with |
